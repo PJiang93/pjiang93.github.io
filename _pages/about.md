@@ -36,6 +36,19 @@ Prospective students are encouraged to email me their CV, transcripts, and a bri
 
 ## Recent News
 
+<details>
+  <summary>
+    <span style="font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif; font-size: 0.95em;">
+      Nov 2026: Ph.D. Student Zhiyuan Chen Wins 1st Place at the 2026 C-BYTES Research Showcase and Student Competition
+    </span>
+  </summary>
+  <div style="font-size: 0.95em;">
+    Congratulations to my Ph.D. student, Zhiyuan Chen, on winning 1st Place in the Poster-BYTES Competition at the 2026 C-BYTES Research Showcase and Student Competition, the annual research showcase of the University of Nebraska at Omaha College of Information Science & Technology, held on November 18, 2026. The award recognizes an excellent poster presentation of his research in the <a href="/astar-lab/">ASTAR Lab</a>. Well deserved, Zhiyuan!
+  </div>
+</details>
+
+<div style="margin-top: 0.5em;"></div>
+
 <details class="news-paper">
   <summary>
     <span style="font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif; font-size: 0.95em;">
