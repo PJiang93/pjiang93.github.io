@@ -7,18 +7,20 @@ redirect_from:
   - /about.html
 ---
 
-I am an Assistant Professor of Cybersecurity at the School of Interdisciplinary Informatics (Si2), University of Nebraska at Omaha (UNO). I earned my Ph.D. in Electrical and Computer Engineering from Old Dominion University (ODU) in 2024, under the guidance of [Dr. Chunsheng Xin](https://www.odu.edu/directory/chunsheng-xin) and [Dr. Hongyi (Michael) Wu](https://ece.engineering.arizona.edu/faculty-staff/faculty/hongyi-michael-wu). Prior to joining UNO, I served as a lecturer in cybersecurity at Old Dominion University starting in 2019. I also hold a B.S. in Communication Engineering from Chongqing University of Posts and Telecommunications (CQUPT), China (2014), and an M.E. in Electrical and Computer Engineering from Old Dominion University (2017).
+I will be joining the [Department of Computer Science](https://ritchieschool.du.edu/computer-science) at the Daniel Felix Ritchie School of Engineering and Computer Science, University of Denver (DU), as an Assistant Professor in January 2027. My research focuses on the security and trustworthiness of autonomous systems, including unmanned aerial vehicles (UAVs) and autonomous vehicles (AVs), and on the security of AI agents. I am currently an Assistant Professor of Cybersecurity at the School of Interdisciplinary Informatics (Si2), University of Nebraska at Omaha (UNO), where I have been since 2024. I earned my Ph.D. in Electrical and Computer Engineering from Old Dominion University (ODU) in 2024, under the guidance of [Dr. Chunsheng Xin](https://www.odu.edu/directory/chunsheng-xin) and [Dr. Hongyi (Michael) Wu](https://ece.engineering.arizona.edu/faculty-staff/faculty/hongyi-michael-wu). Prior to joining UNO, I served as a lecturer in cybersecurity at Old Dominion University starting in 2019. I also hold a B.S. in Communication Engineering from Chongqing University of Posts and Telecommunications (CQUPT), China (2014), and an M.E. in Electrical and Computer Engineering from Old Dominion University (2017).
 
 
 
 ## My Research Interest 
+- Security & Trustworthiness of Autonomous Systems
+  - Unmanned Aerial Vehicles (UAVs)
+  - Autonomous Vehicles (AVs) and V2X
+- Security of AI Agents
 - Cybersecurity & Artificial Intelligence (AI)
 - Wireless Communication
   - 5G/NextG Technology
   - GNSS-Based Localization System
 - Cyber-Physical Systems (CPS)
-  - Autonomous Vehicles
-  - Unmanned Aerial Vehicle
   - Smart Agriculture
 
 ## Prospective Ph.D. Students
@@ -35,6 +37,19 @@ Prospective students are encouraged to email me their CV, transcripts, and a bri
 
 
 ## Recent News
+
+<details>
+  <summary>
+    <span style="font-family: 'Segoe UI', 'Helvetica Neue', Arial, 'Liberation Sans', sans-serif; font-size: 0.95em;">
+      Dec 2026: Joining the University of Denver as an Assistant Professor of Computer Science in January 2027
+    </span>
+  </summary>
+  <div style="font-size: 0.95em;">
+    I am excited to announce that I will be joining the <a href="https://ritchieschool.du.edu/computer-science" target="_blank">Department of Computer Science</a> in the Daniel Felix Ritchie School of Engineering and Computer Science at the University of Denver (DU) as an Assistant Professor in January 2027. My research at DU will focus on the security and trustworthiness of autonomous systems, including unmanned aerial vehicles (UAVs) and autonomous vehicles (AVs), as well as the security of AI agents. I am grateful to my colleagues and students at the University of Nebraska at Omaha, and I look forward to building new collaborations in Denver.
+  </div>
+</details>
+
+<div style="margin-top: 0.5em;"></div>
 
 <details>
   <summary>

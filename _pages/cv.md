@@ -20,7 +20,10 @@ Education
 
 Experience
 ======
-* Assistant Professor, Aug 2024 – Present  
+* Assistant Professor, Jan 2027 – Present  
+  Department of Computer Science, University of Denver, Denver, CO  
+
+* Assistant Professor, Aug 2024 – Dec 2026  
   School of Interdisciplinary Informatics, University of Nebraska at Omaha, Omaha, NE  
 
 * Lecturer, 2019 – 2024  

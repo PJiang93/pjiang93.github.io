@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Peng Jiang"
 title_separator          : "-"
 name                     : &name "Peng Jiang"
-description              : &description "Peng Jiang, Assistant Professor of Cybersecurity at the University of Nebraska at Omaha. Research on cybersecurity, AI, wireless communication, and cyber-physical systems."
+description              : &description "Peng Jiang, incoming Assistant Professor of Computer Science at the University of Denver (January 2027), currently at the University of Nebraska at Omaha. Research on the security and trustworthiness of autonomous systems (UAVs and autonomous vehicles), AI agent security, and wireless communication."
 url                      : "https://pjiang93.github.io" # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "PJiang93/pjiang93.github.io"
@@ -25,10 +25,10 @@ author:
   avatar           : "Biz_pic_Jiang.png"
   name             : "Peng Jiang, Ph.D. "
   pronouns         : # example: "she/her"  
-  bio              : "Assistant Professor, School of Interdisciplinary Informatics (Si2), University of Nebraska at Omaha"
-  location         : "Omaha, NE"
-  employer         : "UNOMAHA"
-  uri              : https://www.unomaha.edu/college-of-information-science-and-technology/about/faculty-staff/peng-jiang.php
+  bio              : "Incoming Assistant Professor<br>Department of Computer Science<br>Ritchie School of Engineering and Computer Science<br>University of Denver"
+  location         : "Omaha, NE → Denver, CO"
+  employer         : "UNO → DU"
+  uri              : # add DU faculty profile URL when available
   email            : "pjiang@unomaha.edu" 
 
   # Academic websites
